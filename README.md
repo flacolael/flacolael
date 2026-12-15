@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" width="100%" alt="flacolael: infra, linux, redes e segurança">
+  <img src="./banner.png" width="100%" alt="flacolael: infra, linux, redes e segurança">
 
   <img src="https://img.shields.io/github/stars/flacolael?style=for-the-badge&logo=github&logoColor=white&label=estrelas&labelColor=000000&color=8B5CF6" alt="estrelas">
   <img src="https://img.shields.io/github/followers/flacolael?style=for-the-badge&logo=github&logoColor=white&label=seguidores&labelColor=000000&color=8B5CF6" alt="seguidores">
@@ -8,7 +8,7 @@
 
 <h2 align="center">Sobre mim</h2>
 
-<img align="left" src="./assets/chip.png" width="190" alt="chip LV">
+<img align="left" src="./chip.png" width="190" alt="chip LV">
 
 ### Oi! Eu sou o Lael 👋
 
@@ -22,7 +22,7 @@ Uso Linux há anos e trato todo incidente como uma aula que ninguém pediu, mas 
 
 ### Projetos principais <sub>(ou: desculpas para dormir tarde)</sub>
 
-<img align="right" src="./assets/radar.png" width="170" alt="radar">
+<img align="right" src="./radar.png" width="170" alt="radar">
 
 <a href="https://github.com/flacolael?tab=repositories"><img src="https://img.shields.io/badge/btradar-000000?style=for-the-badge&logo=github&logoColor=white" alt="btradar"></a>
 Radar de dispositivos Bluetooth no terminal Linux, escrito em C. Para descobrir quantos fones de ouvido tem no ônibus.
