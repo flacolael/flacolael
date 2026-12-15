@@ -78,9 +78,3 @@ Cardputer ADV, T-Embed CC1101, LoRa and SDR: my lab for studying Wi-Fi, BLE, Sub
 > Every badly crimped cable is a lesson. I've had plenty of lessons.
 
 ---
-
-<h2 align="center">Contributions</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=flacolael&bg_color=0d1117&color=c4b5fd&title_color=ffffff&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true&custom_title=Lael%27s%20Contributions" width="100%" alt="contribution graph">
-</div>
