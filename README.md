@@ -12,7 +12,7 @@
 
 ### Hi! I'm Lael 👋
 
-I work in **IT infrastructure** and study **Computer Science** (4th semester, Afya São Lucas). By day, I run cables, fix machines, manage users in Active Directory and close tickets in GLPI. By night, I make my Debian way too pretty for someone who was "just tweaking one thing" and study hardware hacking, always on my own gear (I promise).
+I work in **IT infrastructure** and study **Computer Science** (5th semester, Afya São Lucas). By day, I run cables, fix machines, manage users in Active Directory and close tickets in GLPI. By night, I make my Debian way too pretty for someone who was "just tweaking one thing" and study hardware hacking, always on my own gear (I promise).
 
 I've been using Linux for years and treat every incident as a lesson nobody asked for, but one that always teaches something.
 
