@@ -1,114 +1,84 @@
 <div align="center">
+  <img src="./assets/banner.png" width="100%" alt="flacolael: infra, linux, redes e segurança">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=180&section=header&text=Lael%20Veiga&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Infraestrutura%20de%20TI%20%7C%20Linux%20%7C%20Redes%20%7C%20Seguran%C3%A7a&descAlignY=58&descSize=18)
-
-[![Terminal](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=39D353&background=0D1117&center=false&vCenter=true&width=620&height=50&lines=lael%40infra%3A~%24+whoami;Infra+de+TI+%7C+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;lael%40infra%3A~%24+uname+-o;GNU%2FLinux+no+dia+a+dia+h%C3%A1+anos;lael%40infra%3A~%24+systemctl+status+lael;active+(running)+%E2%80%94+aprendendo+sempre;lael%40infra%3A~%24+cat+objetivo.txt;Est%C3%A1gio+em+TI+%7C+Redes+e+Seguran%C3%A7a)](https://github.com/flacolael)
-
+  <img src="https://img.shields.io/github/stars/flacolael?style=for-the-badge&logo=github&logoColor=white&label=estrelas&labelColor=000000&color=8B5CF6" alt="estrelas">
+  <img src="https://img.shields.io/github/followers/flacolael?style=for-the-badge&logo=github&logoColor=white&label=seguidores&labelColor=000000&color=8B5CF6" alt="seguidores">
+  <img src="https://img.shields.io/badge/aberto_a-est%C3%A1gio_em_TI-8B5CF6?style=for-the-badge&labelColor=000000" alt="aberto a estágio em TI">
 </div>
 
-```text
-╭─ lael@infra: ~ — Konsole ──────────────────────────────────────────────── - o x ─╮
-│ Arquivo  Editar  Exibir  Favoritos  Configurações  Ajuda                         │
-├──────────────────────────────────────────────────────────────────────────────────┤
-│ lael@infra:~$ fastfetch --logo nmap.txt                                          │
-│                                                                                  │
-│ %%%%%%%%%%%%%%%%%%###%%%%%%%%%%%%%%%%%%#                                         │
-│ %%%%%%%%%%#*##*#%%%%%%#*####%%%%%%%%%%%#   lael@infra                            │
-│ %%%%%%%##*%%%#*##*****#**%%#***#%%%%%%%#   ----------                            │
-│ %%%%##*%%####+**++++*******#*%%*##%%%%%#   OS ........: GNU/Linux                │
-│ %%**#%###%%%###*+----=+##*%%%#%*%#*##%%#   Shell .....: bash                     │
-│ ##%*##%%%%%%####*--=-+*###%%%%%%##*##*%#   Terminal ..: Konsole                  │
-│ **+***#*%%%%%#%###***##%##%%%%*****++*##   Local .....: Porto Velho - RO         │
-│ %%%%%#*#***#*############**#**#**%%%%%%#   Atuação ...: Infra e suporte de TI    │
-│ %%%%%%%%%%**+******#****#***#%%%%%%%%%%#   Formação ..: Ciência da Computação    │
-│ %%%%%%%%%%%%%#**********#%%%%%%%%%%%%%%#   Foco ......: Redes, Linux e Segurança │
-│ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#   Stack .....: AD, GLPI, Packet Tracer  │
-│ %%%%%%%%%%%%%%  N M A P  %%%%%%%%%%%%%%#   Idiomas ...: PT, ES, EN               │
-│ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#                                         │
-│                                                                                  │
-│ lael@infra:~$ █                                                                  │
-╰──────────────────────────────────────────────────────────────────────────────────╯
-```
+<h2 align="center">Sobre mim</h2>
 
-## 👋 Sobre mim
+<img align="left" src="./assets/chip.png" width="190" alt="chip LV">
 
-```bash
-lael@infra:~$ cat sobre.txt
-Nome .......: Lael Veiga
-Local ......: Porto Velho - RO
-Atuação ....: Infraestrutura e suporte de TI
-Formação ...: Ciência da Computação (4º período) - Afya São Lucas
-Sistema ....: GNU/Linux
-Foco .......: Redes, administração de sistemas e segurança da informação
-```
+### Oi! Eu sou o Lael 👋
 
-Profissional de **infraestrutura de TI** com experiência prática em ambiente corporativo e estudante de **Ciência da Computação**. Atuo do cabo ao sistema: monto a rede física, mantenho as máquinas, administro usuários e resolvo o problema de quem está do outro lado do chamado. Uso Linux há anos e trato cada incidente como chance de entender o sistema mais a fundo.
+Trabalho com **infraestrutura de TI** e curso **Ciência da Computação** (4º período, Afya São Lucas). De dia, passo cabo, mantenho máquina, administro usuário no Active Directory e fecho chamado no GLPI. De noite, deixo meu Debian bonito demais para quem só ia "ajustar uma coisinha" e estudo hardware hacking, sempre em equipamento próprio (juro).
 
-## 🔧 Experiência prática em infraestrutura
+Uso Linux há anos e trato todo incidente como uma aula que ninguém pediu, mas que sempre ensina alguma coisa. 📍 Porto Velho - RO · 🇪🇸 espanhol avançado
 
-- **Active Directory**: administração de contas de usuário e acessos no ambiente de domínio
-- **GLPI**: registro, acompanhamento e resolução de chamados de suporte
-- **Rede física**: passagem e crimpagem de cabos Ethernet, montagem de pontos de rede e instalação de câmeras
-- **Hardware**: diagnóstico de falhas, manutenção e troca de componentes em computadores
-- **Atendimento**: suporte direto ao usuário, traduzindo problema técnico em solução clara
+<br clear="left">
 
-## 📚 Em evolução constante
+---
 
-- **Linux**: uso diário, linha de comando e administração do sistema
-- **Redes**: projeto de topologias e configuração de equipamentos no Cisco Packet Tracer
-- **Programação**: C e Python, com base em lógica e estruturas da graduação
-- **Segurança da informação**: estudo autodidata com laboratório próprio de hardware (M5Stack Cardputer ADV com firmware Bruce), sempre em equipamentos e redes próprios, para entender como os ataques funcionam e como se defender deles
+### Projetos principais <sub>(ou: desculpas para dormir tarde)</sub>
 
-## 🛠️ Ferramentas
+<img align="right" src="./assets/radar.png" width="170" alt="radar">
+
+<a href="https://github.com/flacolael?tab=repositories"><img src="https://img.shields.io/badge/btradar-000000?style=for-the-badge&logo=github&logoColor=white" alt="btradar"></a>
+Radar de dispositivos Bluetooth no terminal Linux, escrito em C. Para descobrir quantos fones de ouvido tem no ônibus.
+
+<a href="https://github.com/flacolael?tab=repositories"><img src="https://img.shields.io/badge/malware_hunter-000000?style=for-the-badge&logo=github&logoColor=white" alt="malware hunter"></a>
+Caça apps maliciosos em celulares Android via USB/ADB, com quarentena e remoção autorizada. Só em aparelho próprio ou autorizado. 🚧 em desenvolvimento
+
+<img src="https://img.shields.io/badge/cloud_%26_devops-000000?style=for-the-badge&logo=docker&logoColor=white" alt="cloud e devops">
+Aplicação na nuvem com Docker, DNS, HTTPS, CI/CD e monitoramento, feita em grupo na faculdade. Na defesa técnica, a arquitetura e o HTTPS ficaram comigo.
+
+<img src="https://img.shields.io/badge/lab_de_RF-000000?style=for-the-badge&logo=espressif&logoColor=white" alt="laboratório de RF">
+Cardputer ADV, T-Embed CC1101, LoRa e SDR: meu laboratório para estudar Wi-Fi, BLE, Sub-GHz e NFC. Também já encarei CTFs de forense e blue team.
+
+<br clear="right">
+
+---
+
+<h2 align="center">Ferramentas</h2>
 
 <div align="center">
-
-![Ícones](https://skillicons.dev/icons?i=linux,bash,windows,python,c,git,github)
-
-![Active Directory](https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![GLPI](https://img.shields.io/badge/GLPI-2A4B8D?style=for-the-badge)
-![Cisco Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-
+  <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Debian-000000?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
+  <img src="https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Neovim-000000?style=for-the-badge&logo=neovim&logoColor=white" alt="Neovim">
+  <br>
+  <img src="https://img.shields.io/badge/Active_Directory-000000?style=for-the-badge" alt="Active Directory">
+  <img src="https://img.shields.io/badge/GLPI-000000?style=for-the-badge" alt="GLPI">
+  <img src="https://img.shields.io/badge/Packet_Tracer-000000?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer">
+  <img src="https://img.shields.io/badge/HTML-000000?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
 </div>
 
-## 💡 O que eu levo para uma equipe
+---
 
-- **Vivência real de infraestrutura**, não só teoria de sala de aula
-- **Visão completa do ambiente**: rede física, hardware, sistema e usuário
-- **Autonomia para aprender**: boa parte do que sei veio de pesquisar, testar e documentar
-- **Espanhol avançado**, útil em atendimento e documentação
-
-## 📊 GitHub
+<h2 align="center">Contato</h2>
 
 <div align="center">
-
-![Sequência](https://streak-stats.demolab.com?user=flacolael&theme=github-dark-blue&hide_border=true&locale=pt_BR)
-
-![Atividade](https://github-readme-activity-graph.vercel.app/graph?username=flacolael&theme=github-compact&hide_border=true)
-
-</div>
+  <a href="https://github.com/flacolael"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/lael-veiga-14b370412/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <!-- Para mostrar o e-mail: troque SEU_EMAIL e apague as marcas de comentário desta linha -->
+  <!-- <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a> -->
 </div>
 
-## 🌎 Idiomas
+<br>
 
-- Português: nativo
-- Espanhol: avançado
-- Inglês: básico (leitura técnica)
+> "Funciona na minha máquina" não é diagnóstico. É confissão.
 
-## 🎯 Objetivo
+> Todo cabo crimpado errado é uma aula. Eu já tive muitas aulas.
 
-```bash
-lael@infra:~$ cat objetivo.txt
-Estágio em TI para somar com a experiência que já tenho em infraestrutura
-e suporte, e evoluir em redes, administração Linux e segurança.
-```
+---
 
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lael%20Veiga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lael-veiga-14b370412/)
+<h2 align="center">Contribuições</h2>
 
 <div align="center">
-
-![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:238636&height=100&section=footer)
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=flacolael&bg_color=0d1117&color=c4b5fd&title_color=ffffff&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20do%20Lael" width="100%" alt="gráfico de contribuições">
 </div>
