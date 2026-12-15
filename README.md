@@ -76,9 +76,3 @@ Cardputer ADV, T-Embed CC1101, LoRa e SDR: meu laboratório para estudar Wi-Fi, 
 > Todo cabo crimpado errado é uma aula. Eu já tive muitas aulas.
 
 ---
-
-<h2 align="center">Contribuições</h2>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=flacolael&bg_color=0d1117&color=c4b5fd&title_color=ffffff&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20do%20Lael" width="100%" alt="gráfico de contribuições">
-</div>
